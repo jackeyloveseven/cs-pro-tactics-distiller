@@ -1,0 +1,718 @@
+{
+  "map": "de_dust2",
+  "source": "CounterStrike-25K (1k release)",
+  "matches_events": 40,
+  "matches_states": 10,
+  "rounds_events": 804,
+  "rounds_states": 183,
+  "events_summary": {
+    "total_plants": 436,
+    "plant_rate_pct": 54.2,
+    "site_a_plants": 257,
+    "site_b_plants": 179,
+    "site_a_pct": 58.9,
+    "site_b_pct": 41.1,
+    "plant_sec_p25": 51.14,
+    "plant_sec_median": 70.81,
+    "plant_sec_p75": 90.55,
+    "fast_lt30_pct": 3.9,
+    "mid_30_65_pct": 40.4,
+    "late_ge65_pct": 55.7,
+    "first_blood_median_sec": 24.09,
+    "t_win_pct": 50.2,
+    "utility_per_round": {
+      "smokegrenade_detonate": 5.61,
+      "flashbang_detonate": 6.62,
+      "inferno_startburn": 4.34,
+      "hegrenade_detonate": 3.06
+    }
+  },
+  "behavioral_signals": {
+    "t_mid_split_rate": 0.721,
+    "t_lurk_rate": 0.322,
+    "t_fake_rotate_rate": 0.379,
+    "ct_early_push_full_rate": 1.738,
+    "ct_mid_contest_full_rate": 0.5
+  },
+  "priors": {
+    "t_playbook_keys": [
+      "rush_a",
+      "rush_b",
+      "default_a",
+      "default_b",
+      "split_a",
+      "split_b",
+      "fake_a_to_b",
+      "fake_b_to_a",
+      "lurk_a",
+      "lurk_b"
+    ],
+    "t_weights_full": [
+      5,
+      5,
+      15,
+      12,
+      18,
+      13,
+      8,
+      10,
+      8,
+      6
+    ],
+    "t_weights_low": [
+      17,
+      13,
+      6,
+      5,
+      19,
+      14,
+      7,
+      8,
+      6,
+      5
+    ],
+    "ct_playbook_keys": [
+      "standard",
+      "push_a",
+      "push_mid",
+      "push_b",
+      "stack_a",
+      "stack_b",
+      "mid_contest"
+    ],
+    "ct_weights_full": [
+      20,
+      21,
+      19,
+      11,
+      7,
+      6,
+      16
+    ],
+    "ct_weights_low": [
+      16,
+      16,
+      14,
+      10,
+      20,
+      13,
+      11
+    ],
+    "exec_delay_min": 18.4,
+    "exec_delay_max": 28.0
+  },
+  "top_callouts": {
+    "T_t15": [
+      {
+        "place": "OutsideLong",
+        "samples": 192,
+        "pct": 22.2,
+        "mean_xyz": [
+          362.6,
+          -17.3,
+          8.3
+        ]
+      },
+      {
+        "place": "UpperTunnel",
+        "samples": 182,
+        "pct": 21.0,
+        "mean_xyz": [
+          -1644.5,
+          1147.3,
+          45.0
+        ]
+      },
+      {
+        "place": "LongDoors",
+        "samples": 158,
+        "pct": 18.2,
+        "mean_xyz": [
+          739.7,
+          752.2,
+          5.0
+        ]
+      },
+      {
+        "place": "TopofMid",
+        "samples": 148,
+        "pct": 17.1,
+        "mean_xyz": [
+          -335.8,
+          36.5,
+          7.4
+        ]
+      },
+      {
+        "place": "TunnelStairs",
+        "samples": 51,
+        "pct": 5.9,
+        "mean_xyz": [
+          -1142.1,
+          1155.9,
+          -36.3
+        ]
+      },
+      {
+        "place": "LowerTunnel",
+        "samples": 41,
+        "pct": 4.7,
+        "mean_xyz": [
+          -910.9,
+          1382.2,
+          -108.5
+        ]
+      },
+      {
+        "place": "TSpawn",
+        "samples": 25,
+        "pct": 2.9,
+        "mean_xyz": [
+          -367.8,
+          -647.0,
+          87.5
+        ]
+      },
+      {
+        "place": "OutsideTunnel",
+        "samples": 24,
+        "pct": 2.8,
+        "mean_xyz": [
+          -1717.9,
+          445.2,
+          29.6
+        ]
+      },
+      {
+        "place": "Middle",
+        "samples": 15,
+        "pct": 1.7,
+        "mean_xyz": [
+          -383.3,
+          1186.8,
+          -68.2
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 12,
+        "pct": 1.4,
+        "mean_xyz": [
+          -132.4,
+          1119.1,
+          3.8
+        ]
+      }
+    ],
+    "CT_t15": [
+      {
+        "place": "BombsiteB",
+        "samples": 195,
+        "pct": 22.2,
+        "mean_xyz": [
+          -1785.3,
+          2347.9,
+          26.2
+        ]
+      },
+      {
+        "place": "LongA",
+        "samples": 162,
+        "pct": 18.5,
+        "mean_xyz": [
+          1393.5,
+          1481.3,
+          -0.3
+        ]
+      },
+      {
+        "place": "MidDoors",
+        "samples": 115,
+        "pct": 13.1,
+        "mean_xyz": [
+          -550.8,
+          2127.6,
+          -105.4
+        ]
+      },
+      {
+        "place": "UnderA",
+        "samples": 69,
+        "pct": 7.9,
+        "mean_xyz": [
+          901.4,
+          2219.3,
+          14.2
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 55,
+        "pct": 6.3,
+        "mean_xyz": [
+          -39.8,
+          1376.6,
+          3.5
+        ]
+      },
+      {
+        "place": "ShortStairs",
+        "samples": 54,
+        "pct": 6.2,
+        "mean_xyz": [
+          328.8,
+          1565.4,
+          32.8
+        ]
+      },
+      {
+        "place": "LongDoors",
+        "samples": 39,
+        "pct": 4.4,
+        "mean_xyz": [
+          930.1,
+          960.8,
+          4.7
+        ]
+      },
+      {
+        "place": "BDoors",
+        "samples": 30,
+        "pct": 3.4,
+        "mean_xyz": [
+          -1098.2,
+          2348.2,
+          5.4
+        ]
+      },
+      {
+        "place": "LowerTunnel",
+        "samples": 25,
+        "pct": 2.8,
+        "mean_xyz": [
+          -800.3,
+          1414.9,
+          -106.0
+        ]
+      },
+      {
+        "place": "CTSpawn",
+        "samples": 21,
+        "pct": 2.4,
+        "mean_xyz": [
+          82.7,
+          2160.5,
+          -121.7
+        ]
+      }
+    ],
+    "T_t30": [
+      {
+        "place": "LongDoors",
+        "samples": 127,
+        "pct": 17.3,
+        "mean_xyz": [
+          818.5,
+          740.4,
+          7.6
+        ]
+      },
+      {
+        "place": "TopofMid",
+        "samples": 97,
+        "pct": 13.2,
+        "mean_xyz": [
+          -309.1,
+          286.1,
+          5.0
+        ]
+      },
+      {
+        "place": "UpperTunnel",
+        "samples": 72,
+        "pct": 9.8,
+        "mean_xyz": [
+          -1726.1,
+          1137.1,
+          39.4
+        ]
+      },
+      {
+        "place": "LowerTunnel",
+        "samples": 67,
+        "pct": 9.1,
+        "mean_xyz": [
+          -882.2,
+          1391.9,
+          -105.7
+        ]
+      },
+      {
+        "place": "Middle",
+        "samples": 63,
+        "pct": 8.6,
+        "mean_xyz": [
+          -361.6,
+          1239.0,
+          -80.7
+        ]
+      },
+      {
+        "place": "OutsideLong",
+        "samples": 62,
+        "pct": 8.4,
+        "mean_xyz": [
+          315.0,
+          40.0,
+          4.8
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 58,
+        "pct": 7.9,
+        "mean_xyz": [
+          -79.6,
+          1277.8,
+          5.5
+        ]
+      },
+      {
+        "place": "MidDoors",
+        "samples": 33,
+        "pct": 4.5,
+        "mean_xyz": [
+          -406.2,
+          1713.9,
+          -118.9
+        ]
+      },
+      {
+        "place": "LongA",
+        "samples": 32,
+        "pct": 4.4,
+        "mean_xyz": [
+          1394.3,
+          1580.5,
+          -2.0
+        ]
+      },
+      {
+        "place": "TunnelStairs",
+        "samples": 26,
+        "pct": 3.5,
+        "mean_xyz": [
+          -1146.5,
+          1145.2,
+          -30.8
+        ]
+      }
+    ],
+    "CT_t30": [
+      {
+        "place": "BombsiteB",
+        "samples": 143,
+        "pct": 18.4,
+        "mean_xyz": [
+          -1792.5,
+          2427.2,
+          27.4
+        ]
+      },
+      {
+        "place": "MidDoors",
+        "samples": 97,
+        "pct": 12.5,
+        "mean_xyz": [
+          -530.9,
+          2107.3,
+          -109.2
+        ]
+      },
+      {
+        "place": "LongA",
+        "samples": 87,
+        "pct": 11.2,
+        "mean_xyz": [
+          1442.3,
+          1608.4,
+          1.1
+        ]
+      },
+      {
+        "place": "UnderA",
+        "samples": 65,
+        "pct": 8.4,
+        "mean_xyz": [
+          862.3,
+          2229.4,
+          21.2
+        ]
+      },
+      {
+        "place": "ExtendedA",
+        "samples": 51,
+        "pct": 6.6,
+        "mean_xyz": [
+          495.3,
+          2273.2,
+          113.2
+        ]
+      },
+      {
+        "place": "BDoors",
+        "samples": 46,
+        "pct": 5.9,
+        "mean_xyz": [
+          -1072.9,
+          2342.4,
+          1.6
+        ]
+      },
+      {
+        "place": "LongDoors",
+        "samples": 41,
+        "pct": 5.3,
+        "mean_xyz": [
+          818.0,
+          907.2,
+          5.2
+        ]
+      },
+      {
+        "place": "ShortStairs",
+        "samples": 35,
+        "pct": 4.5,
+        "mean_xyz": [
+          338.4,
+          1641.4,
+          32.5
+        ]
+      },
+      {
+        "place": "ARamp",
+        "samples": 34,
+        "pct": 4.4,
+        "mean_xyz": [
+          1362.4,
+          2459.0,
+          48.0
+        ]
+      },
+      {
+        "place": "CTSpawn",
+        "samples": 31,
+        "pct": 4.0,
+        "mean_xyz": [
+          116.0,
+          2178.1,
+          -119.1
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "t_a_main": [
+      {
+        "pos": [
+          1015,
+          981,
+          12
+        ],
+        "samples": 82
+      },
+      {
+        "pos": [
+          638,
+          579,
+          3
+        ],
+        "samples": 80
+      },
+      {
+        "pos": [
+          692,
+          983,
+          5
+        ],
+        "samples": 53
+      }
+    ],
+    "t_a_split": [
+      {
+        "pos": [
+          -69,
+          1357,
+          0
+        ],
+        "samples": 45
+      }
+    ],
+    "t_mid": [
+      {
+        "pos": [
+          -337,
+          1238,
+          -84
+        ],
+        "samples": 43
+      },
+      {
+        "pos": [
+          -529,
+          1424,
+          -112
+        ],
+        "samples": 38
+      },
+      {
+        "pos": [
+          -379,
+          1628,
+          -118
+        ],
+        "samples": 35
+      }
+    ],
+    "t_b_main": [
+      {
+        "pos": [
+          -1662,
+          942,
+          36
+        ],
+        "samples": 110
+      },
+      {
+        "pos": [
+          -1711,
+          1245,
+          38
+        ],
+        "samples": 58
+      },
+      {
+        "pos": [
+          -2000,
+          1229,
+          36
+        ],
+        "samples": 40
+      }
+    ],
+    "t_b_split": [
+      {
+        "pos": [
+          -459,
+          1514,
+          -115
+        ],
+        "samples": 66
+      },
+      {
+        "pos": [
+          -867,
+          1405,
+          -108
+        ],
+        "samples": 49
+      },
+      {
+        "pos": [
+          -346,
+          1228,
+          -85
+        ],
+        "samples": 44
+      }
+    ],
+    "ct_push_a": [
+      {
+        "pos": [
+          1216,
+          2084,
+          3
+        ],
+        "samples": 67
+      },
+      {
+        "pos": [
+          1458,
+          1478,
+          -2
+        ],
+        "samples": 49
+      },
+      {
+        "pos": [
+          1447,
+          1824,
+          6
+        ],
+        "samples": 26
+      }
+    ],
+    "ct_push_mid": [
+      {
+        "pos": [
+          748,
+          912,
+          5
+        ],
+        "samples": 47
+      }
+    ],
+    "ct_push_b": [
+      {
+        "pos": [
+          -1088,
+          2308,
+          -6
+        ],
+        "samples": 55
+      },
+      {
+        "pos": [
+          -1517,
+          2102,
+          2
+        ],
+        "samples": 43
+      },
+      {
+        "pos": [
+          -1572,
+          2515,
+          9
+        ],
+        "samples": 17
+      }
+    ],
+    "ct_flank": [
+      {
+        "pos": [
+          -420,
+          1646,
+          -121
+        ],
+        "samples": 48
+      },
+      {
+        "pos": [
+          -568,
+          1431,
+          -114
+        ],
+        "samples": 24
+      },
+      {
+        "pos": [
+          -353,
+          1182,
+          -89
+        ],
+        "samples": 18
+      }
+    ]
+  }
+}

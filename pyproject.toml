@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cs-pro-tactics-distiller"
+version = "0.1.0"
+description = "Offline statistical tactical distillation from NeurIPS CounterStrike-25K pro matches into zero-overhead CS:GO Legacy / CSGOBetterBots playbooks & waypoint clusters"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "jackeyloveseven" },
+]
+keywords = ["counter-strike", "csgo", "cs2", "neurips", "duckdb", "bot-ai", "sourcemod"]
+dependencies = [
+    "duckdb>=1.1",
+    "fsspec>=2024.6",
+    "huggingface_hub>=0.25",
+    "numpy>=1.26",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+cs-distill = "cs_pro_tactics_distiller.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cs_pro_tactics_distiller"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

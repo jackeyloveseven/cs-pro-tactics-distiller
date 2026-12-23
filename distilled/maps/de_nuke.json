@@ -1,0 +1,710 @@
+{
+  "map": "de_nuke",
+  "source": "CounterStrike-25K (1k release)",
+  "matches_events": 37,
+  "matches_states": 10,
+  "rounds_events": 802,
+  "rounds_states": 220,
+  "events_summary": {
+    "total_plants": 407,
+    "plant_rate_pct": 50.7,
+    "site_a_plants": 206,
+    "site_b_plants": 201,
+    "site_a_pct": 50.6,
+    "site_b_pct": 49.4,
+    "plant_sec_p25": 53.8,
+    "plant_sec_median": 76.23,
+    "plant_sec_p75": 95.19,
+    "fast_lt30_pct": 4.2,
+    "mid_30_65_pct": 35.4,
+    "late_ge65_pct": 60.4,
+    "first_blood_median_sec": 24.88,
+    "t_win_pct": 44.3,
+    "utility_per_round": {
+      "smokegrenade_detonate": 6.11,
+      "flashbang_detonate": 3.97,
+      "inferno_startburn": 4.95,
+      "hegrenade_detonate": 3.72
+    }
+  },
+  "behavioral_signals": {
+    "t_mid_split_rate": 0.886,
+    "t_lurk_rate": 0.255,
+    "t_fake_rotate_rate": 0.427,
+    "ct_early_push_full_rate": 2.233,
+    "ct_mid_contest_full_rate": 0.419
+  },
+  "priors": {
+    "t_playbook_keys": [
+      "rush_a",
+      "rush_b",
+      "default_a",
+      "default_b",
+      "split_a",
+      "split_b",
+      "fake_a_to_b",
+      "fake_b_to_a",
+      "lurk_a",
+      "lurk_b"
+    ],
+    "t_weights_full": [
+      5,
+      5,
+      13,
+      13,
+      17,
+      17,
+      9,
+      9,
+      6,
+      6
+    ],
+    "t_weights_low": [
+      14,
+      14,
+      5,
+      5,
+      18,
+      18,
+      8,
+      8,
+      5,
+      5
+    ],
+    "ct_playbook_keys": [
+      "standard",
+      "push_a",
+      "push_mid",
+      "push_b",
+      "stack_a",
+      "stack_b",
+      "mid_contest"
+    ],
+    "ct_weights_full": [
+      17,
+      21,
+      16,
+      17,
+      7,
+      9,
+      13
+    ],
+    "ct_weights_low": [
+      12,
+      14,
+      9,
+      14,
+      18,
+      26,
+      7
+    ],
+    "exec_delay_min": 19.4,
+    "exec_delay_max": 28.0
+  },
+  "top_callouts": {
+    "T_t15": [
+      {
+        "place": "Outside",
+        "samples": 410,
+        "pct": 38.7,
+        "mean_xyz": [
+          -45.8,
+          -1825.0,
+          -407.2
+        ]
+      },
+      {
+        "place": "Lobby",
+        "samples": 244,
+        "pct": 23.0,
+        "mean_xyz": [
+          -175.0,
+          -937.5,
+          -411.0
+        ]
+      },
+      {
+        "place": "Vending",
+        "samples": 105,
+        "pct": 9.9,
+        "mean_xyz": [
+          -99.5,
+          -496.8,
+          -415.9
+        ]
+      },
+      {
+        "place": "Silo",
+        "samples": 77,
+        "pct": 7.3,
+        "mean_xyz": [
+          197.3,
+          -1565.4,
+          -70.2
+        ]
+      },
+      {
+        "place": "Roof",
+        "samples": 68,
+        "pct": 6.4,
+        "mean_xyz": [
+          -55.4,
+          -848.6,
+          -119.4
+        ]
+      },
+      {
+        "place": "Trophy",
+        "samples": 45,
+        "pct": 4.2,
+        "mean_xyz": [
+          91.4,
+          -404.7,
+          -415.0
+        ]
+      },
+      {
+        "place": "Squeaky",
+        "samples": 42,
+        "pct": 4.0,
+        "mean_xyz": [
+          4.1,
+          -1292.3,
+          -413.6
+        ]
+      },
+      {
+        "place": "TSpawn",
+        "samples": 26,
+        "pct": 2.5,
+        "mean_xyz": [
+          -1233.5,
+          -1130.8,
+          -395.9
+        ]
+      },
+      {
+        "place": "Control",
+        "samples": 18,
+        "pct": 1.7,
+        "mean_xyz": [
+          163.6,
+          -72.3,
+          -415.9
+        ]
+      },
+      {
+        "place": "BombsiteA",
+        "samples": 11,
+        "pct": 1.0,
+        "mean_xyz": [
+          583.1,
+          -1247.6,
+          -414.4
+        ]
+      }
+    ],
+    "CT_t15": [
+      {
+        "place": "BombsiteA",
+        "samples": 224,
+        "pct": 20.9,
+        "mean_xyz": [
+          687.1,
+          -1021.8,
+          -404.8
+        ]
+      },
+      {
+        "place": "Outside",
+        "samples": 202,
+        "pct": 18.9,
+        "mean_xyz": [
+          1230.4,
+          -1406.3,
+          -404.8
+        ]
+      },
+      {
+        "place": "Ramp",
+        "samples": 188,
+        "pct": 17.6,
+        "mean_xyz": [
+          563.7,
+          285.3,
+          -423.5
+        ]
+      },
+      {
+        "place": "Rafters",
+        "samples": 94,
+        "pct": 8.8,
+        "mean_xyz": [
+          704.9,
+          -523.5,
+          -165.4
+        ]
+      },
+      {
+        "place": "Mini",
+        "samples": 53,
+        "pct": 4.9,
+        "mean_xyz": [
+          728.3,
+          -1635.5,
+          -415.9
+        ]
+      },
+      {
+        "place": "Garage",
+        "samples": 48,
+        "pct": 4.5,
+        "mean_xyz": [
+          1872.0,
+          -1865.7,
+          -414.9
+        ]
+      },
+      {
+        "place": "Heaven",
+        "samples": 43,
+        "pct": 4.0,
+        "mean_xyz": [
+          1078.0,
+          -417.7,
+          -125.3
+        ]
+      },
+      {
+        "place": "HutRoof",
+        "samples": 38,
+        "pct": 3.5,
+        "mean_xyz": [
+          415.6,
+          -1068.8,
+          -255.4
+        ]
+      },
+      {
+        "place": "Control",
+        "samples": 30,
+        "pct": 2.8,
+        "mean_xyz": [
+          183.7,
+          11.6,
+          -415.9
+        ]
+      },
+      {
+        "place": "Observation",
+        "samples": 29,
+        "pct": 2.7,
+        "mean_xyz": [
+          1199.1,
+          -607.9,
+          -627.9
+        ]
+      }
+    ],
+    "T_t30": [
+      {
+        "place": "Outside",
+        "samples": 297,
+        "pct": 33.7,
+        "mean_xyz": [
+          336.9,
+          -1867.1,
+          -407.4
+        ]
+      },
+      {
+        "place": "Lobby",
+        "samples": 146,
+        "pct": 16.6,
+        "mean_xyz": [
+          -87.4,
+          -945.7,
+          -404.6
+        ]
+      },
+      {
+        "place": "Vending",
+        "samples": 51,
+        "pct": 5.8,
+        "mean_xyz": [
+          -105.7,
+          -508.9,
+          -415.9
+        ]
+      },
+      {
+        "place": "Trophy",
+        "samples": 51,
+        "pct": 5.8,
+        "mean_xyz": [
+          116.3,
+          -410.5,
+          -415.1
+        ]
+      },
+      {
+        "place": "Silo",
+        "samples": 46,
+        "pct": 5.2,
+        "mean_xyz": [
+          304.3,
+          -1646.8,
+          -125.4
+        ]
+      },
+      {
+        "place": "Secret",
+        "samples": 41,
+        "pct": 4.7,
+        "mean_xyz": [
+          1456.7,
+          -2374.2,
+          -505.9
+        ]
+      },
+      {
+        "place": "Roof",
+        "samples": 38,
+        "pct": 4.3,
+        "mean_xyz": [
+          -82.1,
+          -792.6,
+          -106.2
+        ]
+      },
+      {
+        "place": "Ramp",
+        "samples": 38,
+        "pct": 4.3,
+        "mean_xyz": [
+          609.7,
+          174.3,
+          -519.8
+        ]
+      },
+      {
+        "place": "Squeaky",
+        "samples": 32,
+        "pct": 3.6,
+        "mean_xyz": [
+          -78.2,
+          -1267.2,
+          -414.9
+        ]
+      },
+      {
+        "place": "BombsiteA",
+        "samples": 32,
+        "pct": 3.6,
+        "mean_xyz": [
+          628.0,
+          -1043.0,
+          -409.8
+        ]
+      }
+    ],
+    "CT_t30": [
+      {
+        "place": "BombsiteA",
+        "samples": 168,
+        "pct": 18.5,
+        "mean_xyz": [
+          648.8,
+          -1044.3,
+          -407.8
+        ]
+      },
+      {
+        "place": "Ramp",
+        "samples": 138,
+        "pct": 15.2,
+        "mean_xyz": [
+          596.2,
+          287.1,
+          -435.6
+        ]
+      },
+      {
+        "place": "Outside",
+        "samples": 136,
+        "pct": 15.0,
+        "mean_xyz": [
+          1273.1,
+          -1221.0,
+          -393.7
+        ]
+      },
+      {
+        "place": "Tunnels",
+        "samples": 51,
+        "pct": 5.6,
+        "mean_xyz": [
+          1115.7,
+          -1595.1,
+          -657.4
+        ]
+      },
+      {
+        "place": "Mini",
+        "samples": 51,
+        "pct": 5.6,
+        "mean_xyz": [
+          715.5,
+          -1624.1,
+          -415.9
+        ]
+      },
+      {
+        "place": "Rafters",
+        "samples": 42,
+        "pct": 4.6,
+        "mean_xyz": [
+          725.5,
+          -472.5,
+          -152.1
+        ]
+      },
+      {
+        "place": "Garage",
+        "samples": 36,
+        "pct": 4.0,
+        "mean_xyz": [
+          1872.9,
+          -1946.6,
+          -415.9
+        ]
+      },
+      {
+        "place": "Heaven",
+        "samples": 34,
+        "pct": 3.7,
+        "mean_xyz": [
+          1094.4,
+          -401.2,
+          -130.9
+        ]
+      },
+      {
+        "place": "HutRoof",
+        "samples": 32,
+        "pct": 3.5,
+        "mean_xyz": [
+          391.5,
+          -1009.7,
+          -254.0
+        ]
+      },
+      {
+        "place": "Vents",
+        "samples": 25,
+        "pct": 2.8,
+        "mean_xyz": [
+          590.8,
+          -1430.7,
+          -581.0
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "t_a_main": [
+      {
+        "pos": [
+          -312,
+          -935,
+          -416
+        ],
+        "samples": 179
+      },
+      {
+        "pos": [
+          123,
+          -998,
+          -412
+        ],
+        "samples": 141
+      },
+      {
+        "pos": [
+          -77,
+          -1243,
+          -415
+        ],
+        "samples": 98
+      }
+    ],
+    "t_a_split": [
+      {
+        "pos": [
+          -121,
+          -1167,
+          -415
+        ],
+        "samples": 110
+      },
+      {
+        "pos": [
+          75,
+          -877,
+          -413
+        ],
+        "samples": 88
+      }
+    ],
+    "t_mid": [
+      {
+        "pos": [
+          -72,
+          -1960,
+          -407
+        ],
+        "samples": 118
+      },
+      {
+        "pos": [
+          93,
+          -2064,
+          -414
+        ],
+        "samples": 92
+      },
+      {
+        "pos": [
+          -265,
+          -1759,
+          -415
+        ],
+        "samples": 44
+      }
+    ],
+    "t_b_main": [
+      {
+        "pos": [
+          -91,
+          -515,
+          -415
+        ],
+        "samples": 175
+      },
+      {
+        "pos": [
+          123,
+          -409,
+          -416
+        ],
+        "samples": 97
+      },
+      {
+        "pos": [
+          162,
+          -30,
+          -416
+        ],
+        "samples": 30
+      }
+    ],
+    "t_b_split": [
+      {
+        "pos": [
+          1173,
+          -1736,
+          -635
+        ],
+        "samples": 22
+      }
+    ],
+    "ct_push_a": [
+      {
+        "pos": [
+          780,
+          -1169,
+          -408
+        ],
+        "samples": 143
+      },
+      {
+        "pos": [
+          540,
+          -1376,
+          -416
+        ],
+        "samples": 94
+      },
+      {
+        "pos": [
+          537,
+          -900,
+          -398
+        ],
+        "samples": 94
+      }
+    ],
+    "ct_push_mid": [
+      {
+        "pos": [
+          997,
+          -1380,
+          -412
+        ],
+        "samples": 99
+      },
+      {
+        "pos": [
+          1383,
+          -1491,
+          -412
+        ],
+        "samples": 58
+      },
+      {
+        "pos": [
+          1352,
+          -1149,
+          -411
+        ],
+        "samples": 54
+      }
+    ],
+    "ct_push_b": [
+      {
+        "pos": [
+          1070,
+          -20,
+          -416
+        ],
+        "samples": 59
+      },
+      {
+        "pos": [
+          1238,
+          -430,
+          -410
+        ],
+        "samples": 42
+      },
+      {
+        "pos": [
+          796,
+          -423,
+          -413
+        ],
+        "samples": 20
+      }
+    ],
+    "ct_flank": [
+      {
+        "pos": [
+          399,
+          -1650,
+          -702
+        ],
+        "samples": 44
+      }
+    ]
+  }
+}

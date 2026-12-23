@@ -1,0 +1,652 @@
+{
+  "map": "de_overpass",
+  "source": "CounterStrike-25K (1k release)",
+  "matches_events": 41,
+  "matches_states": 10,
+  "rounds_events": 723,
+  "rounds_states": 169,
+  "events_summary": {
+    "total_plants": 338,
+    "plant_rate_pct": 46.7,
+    "site_a_plants": 155,
+    "site_b_plants": 183,
+    "site_a_pct": 45.9,
+    "site_b_pct": 54.1,
+    "plant_sec_p25": 59.57,
+    "plant_sec_median": 80.18,
+    "plant_sec_p75": 97.13,
+    "fast_lt30_pct": 1.5,
+    "mid_30_65_pct": 31.7,
+    "late_ge65_pct": 66.9,
+    "first_blood_median_sec": 28.02,
+    "t_win_pct": 42.9,
+    "utility_per_round": {
+      "smokegrenade_detonate": 5.85,
+      "flashbang_detonate": 6.08,
+      "inferno_startburn": 5.32,
+      "hegrenade_detonate": 3.82
+    }
+  },
+  "behavioral_signals": {
+    "t_mid_split_rate": 0.953,
+    "t_lurk_rate": 0.444,
+    "t_fake_rotate_rate": 0.341,
+    "ct_early_push_full_rate": 0.781,
+    "ct_mid_contest_full_rate": 0.5
+  },
+  "priors": {
+    "t_playbook_keys": [
+      "rush_a",
+      "rush_b",
+      "default_a",
+      "default_b",
+      "split_a",
+      "split_b",
+      "fake_a_to_b",
+      "fake_b_to_a",
+      "lurk_a",
+      "lurk_b"
+    ],
+    "t_weights_full": [
+      5,
+      5,
+      12,
+      14,
+      16,
+      18,
+      8,
+      7,
+      7,
+      8
+    ],
+    "t_weights_low": [
+      13,
+      15,
+      5,
+      5,
+      17,
+      20,
+      7,
+      6,
+      6,
+      6
+    ],
+    "ct_playbook_keys": [
+      "standard",
+      "push_a",
+      "push_mid",
+      "push_b",
+      "stack_a",
+      "stack_b",
+      "mid_contest"
+    ],
+    "ct_weights_full": [
+      26,
+      14,
+      16,
+      8,
+      8,
+      7,
+      21
+    ],
+    "ct_weights_low": [
+      18,
+      8,
+      12,
+      7,
+      20,
+      23,
+      12
+    ],
+    "exec_delay_min": 21.4,
+    "exec_delay_max": 28.0
+  },
+  "top_callouts": {
+    "T_t15": [
+      {
+        "place": "Tunnels",
+        "samples": 225,
+        "pct": 27.1,
+        "mean_xyz": [
+          -1731.8,
+          -1902.7,
+          209.2
+        ]
+      },
+      {
+        "place": "Fountain",
+        "samples": 201,
+        "pct": 24.2,
+        "mean_xyz": [
+          -2323.6,
+          -2280.2,
+          469.7
+        ]
+      },
+      {
+        "place": "Canal",
+        "samples": 148,
+        "pct": 17.8,
+        "mean_xyz": [
+          -431.0,
+          -891.9,
+          41.7
+        ]
+      },
+      {
+        "place": "Alley",
+        "samples": 91,
+        "pct": 11.0,
+        "mean_xyz": [
+          -615.1,
+          -1681.2,
+          155.2
+        ]
+      },
+      {
+        "place": "Pipe",
+        "samples": 54,
+        "pct": 6.5,
+        "mean_xyz": [
+          -940.0,
+          -937.7,
+          17.8
+        ]
+      },
+      {
+        "place": "Playground",
+        "samples": 41,
+        "pct": 4.9,
+        "mean_xyz": [
+          -2556.4,
+          -2692.5,
+          479.7
+        ]
+      },
+      {
+        "place": "Water",
+        "samples": 37,
+        "pct": 4.5,
+        "mean_xyz": [
+          -1309.5,
+          -789.7,
+          17.0
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 14,
+        "pct": 1.7,
+        "mean_xyz": [
+          -1817.4,
+          -1085.8,
+          125.0
+        ]
+      },
+      {
+        "place": "TStairs",
+        "samples": 7,
+        "pct": 0.8,
+        "mean_xyz": [
+          -732.4,
+          -2175.1,
+          274.2
+        ]
+      },
+      {
+        "place": "TSpawn",
+        "samples": 5,
+        "pct": 0.6,
+        "mean_xyz": [
+          -945.0,
+          -2597.5,
+          206.8
+        ]
+      }
+    ],
+    "CT_t15": [
+      {
+        "place": "LowerPark",
+        "samples": 190,
+        "pct": 22.7,
+        "mean_xyz": [
+          -2460.2,
+          -864.6,
+          425.9
+        ]
+      },
+      {
+        "place": "BombsiteB",
+        "samples": 147,
+        "pct": 17.6,
+        "mean_xyz": [
+          -860.8,
+          175.9,
+          90.2
+        ]
+      },
+      {
+        "place": "Walkway",
+        "samples": 142,
+        "pct": 17.0,
+        "mean_xyz": [
+          -1716.7,
+          -173.6,
+          158.2
+        ]
+      },
+      {
+        "place": "Water",
+        "samples": 74,
+        "pct": 8.9,
+        "mean_xyz": [
+          -1327.8,
+          -61.4,
+          80.0
+        ]
+      },
+      {
+        "place": "UpperPark",
+        "samples": 74,
+        "pct": 8.9,
+        "mean_xyz": [
+          -3466.6,
+          -1157.1,
+          519.6
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 54,
+        "pct": 6.5,
+        "mean_xyz": [
+          -1962.3,
+          -1100.7,
+          213.2
+        ]
+      },
+      {
+        "place": "Canal",
+        "samples": 45,
+        "pct": 5.4,
+        "mean_xyz": [
+          -473.9,
+          14.0,
+          15.7
+        ]
+      },
+      {
+        "place": "Bridge",
+        "samples": 25,
+        "pct": 3.0,
+        "mean_xyz": [
+          -1267.8,
+          -232.8,
+          127.2
+        ]
+      },
+      {
+        "place": "Restroom",
+        "samples": 24,
+        "pct": 2.9,
+        "mean_xyz": [
+          -3058.2,
+          -910.0,
+          476.1
+        ]
+      },
+      {
+        "place": "SnipersNest",
+        "samples": 23,
+        "pct": 2.8,
+        "mean_xyz": [
+          -1815.3,
+          554.6,
+          270.5
+        ]
+      }
+    ],
+    "T_t30": [
+      {
+        "place": "Fountain",
+        "samples": 146,
+        "pct": 20.6,
+        "mean_xyz": [
+          -2478.2,
+          -2100.7,
+          475.3
+        ]
+      },
+      {
+        "place": "Tunnels",
+        "samples": 85,
+        "pct": 12.0,
+        "mean_xyz": [
+          -1710.9,
+          -1962.3,
+          239.9
+        ]
+      },
+      {
+        "place": "Canal",
+        "samples": 71,
+        "pct": 10.0,
+        "mean_xyz": [
+          -421.4,
+          -671.4,
+          35.0
+        ]
+      },
+      {
+        "place": "Alley",
+        "samples": 66,
+        "pct": 9.3,
+        "mean_xyz": [
+          -625.5,
+          -1671.8,
+          158.9
+        ]
+      },
+      {
+        "place": "UpperPark",
+        "samples": 65,
+        "pct": 9.2,
+        "mean_xyz": [
+          -3458.5,
+          -1104.3,
+          512.3
+        ]
+      },
+      {
+        "place": "Water",
+        "samples": 61,
+        "pct": 8.6,
+        "mean_xyz": [
+          -1460.9,
+          -482.3,
+          52.1
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 59,
+        "pct": 8.3,
+        "mean_xyz": [
+          -1918.1,
+          -1091.1,
+          183.2
+        ]
+      },
+      {
+        "place": "LowerPark",
+        "samples": 42,
+        "pct": 5.9,
+        "mean_xyz": [
+          -2505.6,
+          -1083.9,
+          434.4
+        ]
+      },
+      {
+        "place": "BombsiteB",
+        "samples": 27,
+        "pct": 3.8,
+        "mean_xyz": [
+          -932.6,
+          5.0,
+          88.3
+        ]
+      },
+      {
+        "place": "Pipe",
+        "samples": 24,
+        "pct": 3.4,
+        "mean_xyz": [
+          -955.0,
+          -958.2,
+          15.8
+        ]
+      }
+    ],
+    "CT_t30": [
+      {
+        "place": "LowerPark",
+        "samples": 116,
+        "pct": 15.8,
+        "mean_xyz": [
+          -2418.7,
+          -521.9,
+          435.8
+        ]
+      },
+      {
+        "place": "BombsiteB",
+        "samples": 105,
+        "pct": 14.3,
+        "mean_xyz": [
+          -900.6,
+          202.1,
+          92.7
+        ]
+      },
+      {
+        "place": "Water",
+        "samples": 91,
+        "pct": 12.4,
+        "mean_xyz": [
+          -1380.5,
+          -185.9,
+          64.2
+        ]
+      },
+      {
+        "place": "Walkway",
+        "samples": 82,
+        "pct": 11.2,
+        "mean_xyz": [
+          -1769.7,
+          -150.6,
+          144.6
+        ]
+      },
+      {
+        "place": "Canal",
+        "samples": 65,
+        "pct": 8.9,
+        "mean_xyz": [
+          -445.0,
+          -154.5,
+          19.7
+        ]
+      },
+      {
+        "place": "UpperPark",
+        "samples": 64,
+        "pct": 8.7,
+        "mean_xyz": [
+          -3421.8,
+          -821.9,
+          511.9
+        ]
+      },
+      {
+        "place": "BombsiteA",
+        "samples": 59,
+        "pct": 8.0,
+        "mean_xyz": [
+          -2501.3,
+          753.3,
+          490.8
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 29,
+        "pct": 4.0,
+        "mean_xyz": [
+          -1944.3,
+          -1076.7,
+          184.3
+        ]
+      },
+      {
+        "place": "Construction",
+        "samples": 26,
+        "pct": 3.5,
+        "mean_xyz": [
+          -963.7,
+          -485.0,
+          110.6
+        ]
+      },
+      {
+        "place": "UnderA",
+        "samples": 14,
+        "pct": 1.9,
+        "mean_xyz": [
+          -1932.9,
+          536.5,
+          131.7
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "t_a_split": [
+      {
+        "pos": [
+          -2168,
+          -1278,
+          396
+        ],
+        "samples": 24
+      }
+    ],
+    "t_mid": [
+      {
+        "pos": [
+          -1847,
+          -1511,
+          100
+        ],
+        "samples": 72
+      },
+      {
+        "pos": [
+          -1834,
+          -1063,
+          115
+        ],
+        "samples": 62
+      },
+      {
+        "pos": [
+          -1443,
+          -988,
+          37
+        ],
+        "samples": 17
+      }
+    ],
+    "t_b_main": [
+      {
+        "pos": [
+          -369,
+          -785,
+          36
+        ],
+        "samples": 88
+      },
+      {
+        "pos": [
+          -904,
+          -912,
+          27
+        ],
+        "samples": 63
+      },
+      {
+        "pos": [
+          -546,
+          -1070,
+          51
+        ],
+        "samples": 53
+      }
+    ],
+    "t_b_split": [
+      {
+        "pos": [
+          -1036,
+          -945,
+          14
+        ],
+        "samples": 48
+      },
+      {
+        "pos": [
+          -1310,
+          -736,
+          21
+        ],
+        "samples": 26
+      }
+    ],
+    "ct_push_a": [
+      {
+        "pos": [
+          -3637,
+          -1419,
+          503
+        ],
+        "samples": 17
+      }
+    ],
+    "ct_push_mid": [
+      {
+        "pos": [
+          -1926,
+          -1314,
+          244
+        ],
+        "samples": 45
+      }
+    ],
+    "ct_push_b": [
+      {
+        "pos": [
+          -1038,
+          -498,
+          90
+        ],
+        "samples": 55
+      }
+    ],
+    "ct_flank": [
+      {
+        "pos": [
+          -1778,
+          -22,
+          135
+        ],
+        "samples": 95
+      },
+      {
+        "pos": [
+          -1738,
+          -303,
+          160
+        ],
+        "samples": 92
+      },
+      {
+        "pos": [
+          -1463,
+          -92,
+          123
+        ],
+        "samples": 66
+      }
+    ]
+  }
+}

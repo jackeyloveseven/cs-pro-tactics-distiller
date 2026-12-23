@@ -1,0 +1,692 @@
+{
+  "map": "de_mirage",
+  "source": "CounterStrike-25K (1k release)",
+  "matches_events": 40,
+  "matches_states": 10,
+  "rounds_events": 879,
+  "rounds_states": 201,
+  "events_summary": {
+    "total_plants": 396,
+    "plant_rate_pct": 45.1,
+    "site_a_plants": 247,
+    "site_b_plants": 149,
+    "site_a_pct": 62.4,
+    "site_b_pct": 37.6,
+    "plant_sec_p25": 41.19,
+    "plant_sec_median": 63.57,
+    "plant_sec_p75": 83.18,
+    "fast_lt30_pct": 4.3,
+    "mid_30_65_pct": 47.2,
+    "late_ge65_pct": 48.5,
+    "first_blood_median_sec": 24.14,
+    "t_win_pct": 41.2,
+    "utility_per_round": {
+      "smokegrenade_detonate": 5.87,
+      "flashbang_detonate": 5.46,
+      "inferno_startburn": 4.82,
+      "hegrenade_detonate": 3.15
+    }
+  },
+  "behavioral_signals": {
+    "t_mid_split_rate": 0.746,
+    "t_lurk_rate": 0.443,
+    "t_fake_rotate_rate": 0.259,
+    "ct_early_push_full_rate": 1.286,
+    "ct_mid_contest_full_rate": 0.8
+  },
+  "priors": {
+    "t_playbook_keys": [
+      "rush_a",
+      "rush_b",
+      "default_a",
+      "default_b",
+      "split_a",
+      "split_b",
+      "fake_a_to_b",
+      "fake_b_to_a",
+      "lurk_a",
+      "lurk_b"
+    ],
+    "t_weights_full": [
+      6,
+      5,
+      15,
+      10,
+      20,
+      13,
+      6,
+      8,
+      10,
+      7
+    ],
+    "t_weights_low": [
+      18,
+      12,
+      6,
+      5,
+      20,
+      14,
+      6,
+      7,
+      7,
+      5
+    ],
+    "ct_playbook_keys": [
+      "standard",
+      "push_a",
+      "push_mid",
+      "push_b",
+      "stack_a",
+      "stack_b",
+      "mid_contest"
+    ],
+    "ct_weights_full": [
+      21,
+      9,
+      21,
+      11,
+      7,
+      6,
+      25
+    ],
+    "ct_weights_low": [
+      18,
+      10,
+      17,
+      10,
+      14,
+      14,
+      17
+    ],
+    "exec_delay_min": 14.8,
+    "exec_delay_max": 25.4
+  },
+  "top_callouts": {
+    "T_t15": [
+      {
+        "place": "TopofMid",
+        "samples": 177,
+        "pct": 18.4,
+        "mean_xyz": [
+          295.6,
+          -375.9,
+          -161.1
+        ]
+      },
+      {
+        "place": "BackAlley",
+        "samples": 162,
+        "pct": 16.8,
+        "mean_xyz": [
+          -570.5,
+          580.8,
+          -96.6
+        ]
+      },
+      {
+        "place": "PalaceAlley",
+        "samples": 132,
+        "pct": 13.7,
+        "mean_xyz": [
+          781.1,
+          -1353.7,
+          -210.5
+        ]
+      },
+      {
+        "place": "PalaceInterior",
+        "samples": 126,
+        "pct": 13.1,
+        "mean_xyz": [
+          601.8,
+          -2073.3,
+          -56.4
+        ]
+      },
+      {
+        "place": "SideAlley",
+        "samples": 106,
+        "pct": 11.0,
+        "mean_xyz": [
+          388.7,
+          295.0,
+          -236.7
+        ]
+      },
+      {
+        "place": "Underpass",
+        "samples": 84,
+        "pct": 8.7,
+        "mean_xyz": [
+          -842.6,
+          372.1,
+          -320.7
+        ]
+      },
+      {
+        "place": "TRamp",
+        "samples": 51,
+        "pct": 5.3,
+        "mean_xyz": [
+          377.8,
+          -1636.4,
+          -202.5
+        ]
+      },
+      {
+        "place": "Apartments",
+        "samples": 34,
+        "pct": 3.5,
+        "mean_xyz": [
+          -1241.7,
+          678.6,
+          -66.2
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 21,
+        "pct": 2.2,
+        "mean_xyz": [
+          -421.1,
+          -319.2,
+          -165.7
+        ]
+      },
+      {
+        "place": "Middle",
+        "samples": 20,
+        "pct": 2.1,
+        "mean_xyz": [
+          -328.2,
+          -752.7,
+          -225.8
+        ]
+      }
+    ],
+    "CT_t15": [
+      {
+        "place": "BombsiteA",
+        "samples": 207,
+        "pct": 21.3,
+        "mean_xyz": [
+          -412.4,
+          -1878.3,
+          -162.7
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 96,
+        "pct": 9.9,
+        "mean_xyz": [
+          -870.2,
+          -37.1,
+          -168.5
+        ]
+      },
+      {
+        "place": "SnipersNest",
+        "samples": 96,
+        "pct": 9.9,
+        "mean_xyz": [
+          -1193.3,
+          -744.7,
+          -160.3
+        ]
+      },
+      {
+        "place": "Truck",
+        "samples": 94,
+        "pct": 9.7,
+        "mean_xyz": [
+          -2186.6,
+          737.2,
+          -101.0
+        ]
+      },
+      {
+        "place": "BombsiteB",
+        "samples": 85,
+        "pct": 8.8,
+        "mean_xyz": [
+          -1911.7,
+          389.4,
+          -155.1
+        ]
+      },
+      {
+        "place": "CTSpawn",
+        "samples": 85,
+        "pct": 8.8,
+        "mean_xyz": [
+          -1166.7,
+          -1618.9,
+          -168.8
+        ]
+      },
+      {
+        "place": "Underpass",
+        "samples": 50,
+        "pct": 5.1,
+        "mean_xyz": [
+          -932.5,
+          -28.3,
+          -248.6
+        ]
+      },
+      {
+        "place": "Middle",
+        "samples": 50,
+        "pct": 5.1,
+        "mean_xyz": [
+          -545.7,
+          -716.5,
+          -240.1
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 47,
+        "pct": 4.8,
+        "mean_xyz": [
+          -656.3,
+          -1070.5,
+          -186.4
+        ]
+      },
+      {
+        "place": "Stairs",
+        "samples": 47,
+        "pct": 4.8,
+        "mean_xyz": [
+          -509.1,
+          -1505.1,
+          -58.6
+        ]
+      }
+    ],
+    "T_t30": [
+      {
+        "place": "PalaceInterior",
+        "samples": 99,
+        "pct": 12.8,
+        "mean_xyz": [
+          383.9,
+          -2003.1,
+          -75.0
+        ]
+      },
+      {
+        "place": "TopofMid",
+        "samples": 93,
+        "pct": 12.0,
+        "mean_xyz": [
+          358.7,
+          -500.3,
+          -163.9
+        ]
+      },
+      {
+        "place": "Middle",
+        "samples": 75,
+        "pct": 9.7,
+        "mean_xyz": [
+          -494.3,
+          -717.6,
+          -235.3
+        ]
+      },
+      {
+        "place": "Apartments",
+        "samples": 72,
+        "pct": 9.3,
+        "mean_xyz": [
+          -1481.3,
+          692.9,
+          -61.3
+        ]
+      },
+      {
+        "place": "Underpass",
+        "samples": 69,
+        "pct": 8.9,
+        "mean_xyz": [
+          -929.6,
+          8.8,
+          -319.7
+        ]
+      },
+      {
+        "place": "BombsiteA",
+        "samples": 67,
+        "pct": 8.7,
+        "mean_xyz": [
+          -334.0,
+          -1846.8,
+          -162.3
+        ]
+      },
+      {
+        "place": "BackAlley",
+        "samples": 56,
+        "pct": 7.3,
+        "mean_xyz": [
+          -481.2,
+          561.1,
+          -80.8
+        ]
+      },
+      {
+        "place": "PalaceAlley",
+        "samples": 47,
+        "pct": 6.1,
+        "mean_xyz": [
+          826.5,
+          -1365.5,
+          -198.5
+        ]
+      },
+      {
+        "place": "SideAlley",
+        "samples": 38,
+        "pct": 4.9,
+        "mean_xyz": [
+          478.6,
+          374.8,
+          -237.4
+        ]
+      },
+      {
+        "place": "TSpawn",
+        "samples": 37,
+        "pct": 4.8,
+        "mean_xyz": [
+          1255.3,
+          -352.1,
+          -200.5
+        ]
+      }
+    ],
+    "CT_t30": [
+      {
+        "place": "BombsiteA",
+        "samples": 145,
+        "pct": 17.3,
+        "mean_xyz": [
+          -502.8,
+          -1907.5,
+          -163.3
+        ]
+      },
+      {
+        "place": "CTSpawn",
+        "samples": 129,
+        "pct": 15.4,
+        "mean_xyz": [
+          -1258.7,
+          -1695.2,
+          -177.7
+        ]
+      },
+      {
+        "place": "BombsiteB",
+        "samples": 98,
+        "pct": 11.7,
+        "mean_xyz": [
+          -1956.1,
+          247.3,
+          -160.1
+        ]
+      },
+      {
+        "place": "Catwalk",
+        "samples": 71,
+        "pct": 8.5,
+        "mean_xyz": [
+          -868.6,
+          -12.2,
+          -163.4
+        ]
+      },
+      {
+        "place": "Jungle",
+        "samples": 51,
+        "pct": 6.1,
+        "mean_xyz": [
+          -952.4,
+          -1379.6,
+          -165.0
+        ]
+      },
+      {
+        "place": "Connector",
+        "samples": 46,
+        "pct": 5.5,
+        "mean_xyz": [
+          -624.5,
+          -1099.1,
+          -182.4
+        ]
+      },
+      {
+        "place": "PalaceInterior",
+        "samples": 44,
+        "pct": 5.2,
+        "mean_xyz": [
+          166.8,
+          -1901.4,
+          -96.4
+        ]
+      },
+      {
+        "place": "Underpass",
+        "samples": 39,
+        "pct": 4.6,
+        "mean_xyz": [
+          -850.4,
+          113.9,
+          -175.5
+        ]
+      },
+      {
+        "place": "Apartments",
+        "samples": 37,
+        "pct": 4.4,
+        "mean_xyz": [
+          -1704.7,
+          770.8,
+          -46.1
+        ]
+      },
+      {
+        "place": "Shop",
+        "samples": 36,
+        "pct": 4.3,
+        "mean_xyz": [
+          -1934.4,
+          -550.0,
+          -162.7
+        ]
+      }
+    ]
+  },
+  "variants": {
+    "t_a_main": [
+      {
+        "pos": [
+          1188,
+          -1077,
+          -232
+        ],
+        "samples": 51
+      },
+      {
+        "pos": [
+          829,
+          -1115,
+          -258
+        ],
+        "samples": 22
+      }
+    ],
+    "t_a_split": [
+      {
+        "pos": [
+          350,
+          -2183,
+          -40
+        ],
+        "samples": 43
+      },
+      {
+        "pos": [
+          547,
+          -2196,
+          -39
+        ],
+        "samples": 38
+      },
+      {
+        "pos": [
+          74,
+          -2248,
+          -40
+        ],
+        "samples": 37
+      }
+    ],
+    "t_mid": [
+      {
+        "pos": [
+          386,
+          -397,
+          -162
+        ],
+        "samples": 51
+      },
+      {
+        "pos": [
+          145,
+          -745,
+          -167
+        ],
+        "samples": 42
+      }
+    ],
+    "t_b_main": [
+      {
+        "pos": [
+          -1094,
+          619,
+          -76
+        ],
+        "samples": 38
+      },
+      {
+        "pos": [
+          -1694,
+          725,
+          -55
+        ],
+        "samples": 19
+      }
+    ],
+    "t_b_split": [
+      {
+        "pos": [
+          -832,
+          588,
+          -80
+        ],
+        "samples": 93
+      },
+      {
+        "pos": [
+          -251,
+          558,
+          -79
+        ],
+        "samples": 63
+      },
+      {
+        "pos": [
+          -523,
+          538,
+          -91
+        ],
+        "samples": 51
+      }
+    ],
+    "ct_push_a": [
+      {
+        "pos": [
+          -789,
+          -2212,
+          -175
+        ],
+        "samples": 64
+      },
+      {
+        "pos": [
+          -314,
+          -2168,
+          -174
+        ],
+        "samples": 34
+      },
+      {
+        "pos": [
+          -418,
+          -2364,
+          -165
+        ],
+        "samples": 31
+      }
+    ],
+    "ct_push_mid": [
+      {
+        "pos": [
+          -591,
+          -1242,
+          -163
+        ],
+        "samples": 100
+      },
+      {
+        "pos": [
+          -494,
+          -1523,
+          -78
+        ],
+        "samples": 88
+      },
+      {
+        "pos": [
+          -779,
+          -1388,
+          -165
+        ],
+        "samples": 84
+      }
+    ],
+    "ct_push_b": [
+      {
+        "pos": [
+          -1961,
+          -485,
+          -153
+        ],
+        "samples": 38
+      },
+      {
+        "pos": [
+          -2105,
+          -44,
+          -162
+        ],
+        "samples": 26
+      }
+    ]
+  }
+}
